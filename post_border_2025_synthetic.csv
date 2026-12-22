@@ -1,0 +1,171 @@
+no,company_name,pib_no,pib_date,province,region,commodity,hs_code,quantity,inspection_date,suspected_violation,violation,final_sanction
+1,PT Fiktif Indo Sukses,421533,2024-11-29,Jawa Barat,Kab. Bandung,Produk Kehutanan,4823.90.99,8.000 KGM,2025-01-02,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+2,PT Fiktif Makmur Elektrik,706833,2024-11-14,Banten,Kab. Tangerang,Plastik Hilir,3924.10.90,5 PCE,2025-01-03,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+3,PT Fiktif Nusantara Bersama,544212,2024-12-14,Banten,Kab. Tangerang,Plastik Hilir,3926.90.99,1 PCE,2025-01-03,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+4,PT Fiktif Abadi Plastindo,947904,2024-09-09,Jawa Barat,Kab. Bandung,Plastik Hilir,3926.90.99,2.400 PCE,2025-01-06,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+5,PT Fiktif Harapan Utama,738843,2024-12-11,Jawa Barat,Kab. Karawang,UTTP - Timbangan,8423.10.10,10 SET,2025-01-07,Tidak memiliki Persetujuan Tipe,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+6,PT Fiktif Indo Pratama,680167,2024-12-09,Jawa Barat,Kab. Bogor,SNI Wajib - Kipas Angin,8414.51.10,50 PCE,2025-01-13,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+7,PT Fiktif Cahaya Elektrik,826179,2024-11-12,Banten,Kab. Tangerang,Plastik Hilir,3919.10.99,5.000 PCE,2025-01-17,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+8,PT Fiktif Tri Persada,959186,2024-11-21,Banten,Kab. Tangerang,UTTP - Timbangan,8423.10.10,100 SET,2025-01-18,Tidak memiliki Persetujuan Tipe,Tidak memiliki Persetujuan Tipe,Surat Peringatan/Teguran dan Pemusnahan Barang
+9,PT Fiktif Sinar Bersama,303937,2024-12-05,Banten,Kab. Tangerang,Plastik Hilir,3926.90.99,250 PCE,2025-01-23,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+10,PT Fiktif Indo Mandiri,351876,2024-12-09,Jawa Barat,Kab. Bandung,Produk Tertentu (Mainan Anak-anak),9503.00.99,20 PCE,2025-01-27,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+11,PT Fiktif Prima Mandiri,494469,2024-12-24,Jawa Barat,Kab. Karawang,Makanan dan Minuman,2106.90.99,2.000 KGM,2025-02-01,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+12,PT Fiktif Mitra Elektrik,396097,2025-01-05,Banten,Kab. Serang,Plastik Hilir,3919.10.99,1.000 PCE,2025-02-01,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+13,PT Fiktif Abadi Persada,734416,2025-01-15,Jawa Barat,Kab. Bogor,Plastik Hilir,3926.90.39,1.000 PCE,2025-02-01,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+14,PT Fiktif Mitra Teknik,979558,2024-09-05,Jawa Barat,Kab. Bekasi,Plastik Hilir,3924.10.90,500 PCE,2025-02-04,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+15,PT Fiktif Cahaya Elektrik,563520,2025-01-21,Banten,Kab. Tangerang,Plastik Hilir,3924.10.90,10 PCE,2025-02-06,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+16,PT Fiktif Graha Kimia,575356,2024-12-01,Jawa Barat,Kota Depok,Plastik Hilir,3926.90.39,5 PCE,2025-02-08,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+17,PT Fiktif Prima Gemilang,988812,2024-10-12,Jawa Barat,Kab. Karawang,Plastik Hilir,3926.90.99,100 PCE,2025-02-12,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+18,PT Fiktif Dwi Trading,571548,2024-11-24,Jawa Barat,Kab. Bandung Barat,Plastik Hilir,3924.10.90,50 PCE,2025-02-14,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+19,PT Fiktif Bintang Persada,192641,2025-01-02,Banten,Kab. Tangerang,Plastik Hilir,3923.90.90,10 PCE,2025-02-14,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+20,PT Fiktif Bumi Gemilang,518464,2025-01-15,Jawa Barat,Kab. Bogor,Bahan Baku Plastik,3902.30.90,"4,626 TNE",2025-02-15,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+21,PT Fiktif Dwi Mandiri,288019,2024-12-23,Jawa Barat,Kab. Bekasi,Produk Kehutanan,4819.10.00,3.750 KGM,2025-02-15,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+22,PT Fiktif Prima Sukses,623866,2025-01-09,Banten,Kota Tangerang,Plastik Hilir,3926.90.39,500 PCE,2025-02-16,Tidak memiliki PI dan LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+23,PT Fiktif Bintang Logistik,353976,2025-01-24,Jawa Barat,Kab. Karawang,Produk Kehutanan,4411.14.00,500 KGM,2025-02-17,Tidak memiliki LS,Tidak memiliki LS,Pemblokiran Akses Pabean
+24,PT Fiktif Karya Sejahtera,866916,2025-01-09,Jawa Barat,Kab. Bekasi,Produk Tertentu (Mainan Anak-anak),9503.00.99,100 PCE,2025-02-18,Tidak memiliki LS,Tidak memiliki LS,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+25,PT Fiktif Bumi Niaga,855026,2025-01-13,Jawa Barat,Kota Bandung,Plastik Hilir,3924.10.90,1.000 PCE,2025-02-22,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+26,PT Fiktif Bintang Mandiri,364278,2025-02-05,Jawa Barat,Kota Bekasi,Plastik Hilir,3926.90.39,20 PCE,2025-02-24,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+27,PT Fiktif Nusantara Persada,811470,2025-02-06,Jawa Barat,Kab. Bogor,SNI Wajib - Penanak Nasi,8516.60.10,50 PCE,2025-02-27,Tidak memiliki NPB,Tidak memiliki NPB,Pemblokiran Akses Pabean
+28,PT Fiktif Abadi Mandiri,576349,2025-01-26,Jawa Barat,Kab. Bekasi,Plastik Hilir,3924.10.90,50 PCE,2025-02-28,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+29,PT Fiktif Cahaya Niaga,247127,2024-12-06,Jawa Barat,Kab. Bogor,SNI Wajib - Kipas Angin,8414.51.10,1.000 PCE,2025-03-09,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+30,PT Fiktif Bintang Perkasa,471427,2025-01-14,Banten,Kota Tangerang,Plastik Hilir,3923.90.90,500 PCE,2025-03-13,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+31,PT Fiktif Global Lestari,462210,2025-02-17,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,500 PCE,2025-03-19,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+32,PT Fiktif Karya Trading,975889,2025-02-14,Banten,Kab. Tangerang,Produk Kehutanan,4411.14.00,5.750 KGM,2025-03-19,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+33,PT Fiktif Jaya Teknik,894290,2025-02-25,Jawa Barat,Kab. Karawang,Produk Kehutanan,4819.10.00,3.750 KGM,2025-03-27,Tidak memiliki LS,Tidak memiliki LS,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+34,PT Fiktif Bintang Persada,802582,2025-03-01,Jawa Barat,Kota Bogor,Makanan dan Minuman,2106.90.99,8.750 KGM,2025-04-02,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+35,PT Fiktif Mitra Sejahtera,443137,2025-02-23,Jawa Barat,Kota Bandung,Plastik Hilir,3923.90.90,50 PCE,2025-04-09,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+36,PT Fiktif Dwi Gemilang,454197,2025-03-23,Jawa Barat,Kota Bekasi,Plastik Hilir,3924.10.90,250 PCE,2025-04-14,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+37,PT Fiktif Sinar Lestari,372432,2025-02-17,Banten,Kota Tangerang,Plastik Hilir,3919.90.99,50 PCE,2025-04-18,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+38,PT Fiktif Cahaya Gemilang,993989,2024-10-07,Banten,Kab. Serang,Plastik Hilir,3926.90.39,5.000 PCE,2025-04-18,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+39,PT Fiktif Jaya Elektrik,373163,2025-04-09,Jawa Barat,Kab. Karawang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,100 PCE,2025-05-02,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran
+40,PT Fiktif Prima Mandiri,216717,2025-03-13,Banten,Kab. Serang,Plastik Hilir,3923.90.90,2.400 PCE,2025-05-04,Tidak memiliki PI dan LS,Tidak memiliki PI dan LS,Surat Peringatan/Teguran
+41,PT Fiktif Makmur Sejahtera,687990,2025-05-08,Jawa Barat,Kab. Bogor,Plastik Hilir,3919.10.99,50 PCE,2025-05-22,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+42,PT Fiktif Graha Utama,878868,2025-03-07,Banten,Kab. Tangerang,Produk Kehutanan,4411.14.00,250 KGM,2025-06-04,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+43,PT Fiktif Dwi Teknik,409980,2025-04-29,Banten,Kab. Tangerang,Plastik Hilir,3926.90.99,100 PCE,2025-06-06,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+44,PT Fiktif Dwi Elektrik,375017,2025-04-25,Banten,Kab. Tangerang,SNI Wajib - Kipas Angin,8414.59.41,2 PCE,2025-06-07,Tidak memiliki NPB,Tidak mencantumkan NPB dalam PIB,Surat Peringatan/Teguran
+45,PT Fiktif Graha Pangan,935529,2025-04-30,Banten,Kota Tangerang,UTTP - Timbangan,8423.81.10,1 SET,2025-06-09,Tidak memiliki Persetujuan Tipe,Tidak memiliki Persetujuan Tipe,Surat Peringatan/Teguran
+46,PT Fiktif Bintang Mandiri,139479,2025-05-14,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0504.00.00,9.750 KGM,2025-06-10,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+47,PT Fiktif Global Elektrik,963680,2025-04-08,Banten,Kota Tangerang,Hewan dan Produk Hewan,0504.00.00,3.500 KGM,2025-06-11,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+48,PT Fiktif Prima Pratama,876577,2025-05-21,Jawa Barat,Kab. Bogor,Hewan dan Produk Hewan,0202.30.00,9.000 KGM,2025-06-11,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+49,PT Fiktif Dwi Makmur,758246,2025-05-19,Banten,Kab. Tangerang,Hasil Perikanan,0306.17.19,1.500 KGM,2025-06-11,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+50,PT Fiktif Tri Elektrik,390103,2025-05-07,Jawa Barat,Kab. Bekasi,Hasil Perikanan,0304.99.10,4.250 KGM,2025-06-12,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+51,PT Fiktif Dwi Industri,739843,2025-05-04,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,2 PCE,2025-06-13,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+52,PT Fiktif Cahaya Industri,462583,2025-06-02,Jawa Barat,Kota Bogor,Plastik Hilir,3919.90.99,500 PCE,2025-06-16,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+53,PT Fiktif Sinar Sejahtera,956684,2025-05-15,Jawa Barat,Kota Bekasi,Plastik Hilir,3923.90.90,5.000 PCE,2025-06-20,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+54,PT Fiktif Indo Industri,689300,2025-05-26,Banten,Kab. Tangerang,Bahan Kimia Tertentu,2922.41.00,3.750 KGM,2025-06-21,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+55,PT Fiktif Surya Niaga,194627,2025-05-29,Banten,Kab. Tangerang,Plastik Hilir,3924.10.90,10 PCE,2025-06-23,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+56,PT Fiktif Surya Niaga,401833,2025-06-15,Jawa Barat,Kab. Bogor,Hasil Perikanan,0306.17.19,7.750 KGM,2025-06-28,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+57,PT Fiktif Dwi Bersama,160130,2025-05-28,Jawa Barat,Kab. Bekasi,Produk Tertentu (Mainan Anak-anak),9503.00.99,2 PCE,2025-06-28,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+58,PT Fiktif Nusantara Persada,168393,2025-05-28,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0202.30.00,750 KGM,2025-07-01,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+59,PT Fiktif Karya Kimia,438062,2025-05-30,Banten,Kab. Tangerang,Plastik Hilir,3926.90.99,50 PCE,2025-07-01,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+60,PT Fiktif Tri Persada,466676,2025-04-20,Jawa Barat,Kab. Karawang,Makanan dan Minuman,1704.90.99,1.250 KGM,2025-07-02,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+61,PT Fiktif Karya Perkasa,756219,2025-05-26,Jawa Barat,Kab. Bekasi,UTTP - Timbangan,8423.81.10,20 SET,2025-07-03,Tidak memiliki Persetujuan Tipe,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+62,PT Fiktif Dwi Teknik,591431,2025-05-30,Jawa Barat,Kab. Bandung,Plastik Hilir,3919.10.99,100 PCE,2025-07-05,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+63,PT Fiktif Cahaya Trading,396302,2025-04-11,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0504.00.00,3.500 KGM,2025-07-05,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+64,PT Fiktif Sentosa Niaga,828531,2025-05-29,Banten,Kab. Tangerang,Makanan dan Minuman,2106.90.99,7.250 KGM,2025-07-05,Tidak memiliki PI,Tidak memiliki PI,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+65,PT Fiktif Dwi Pratama,377016,2025-05-06,Banten,Kab. Tangerang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,500 PCE,2025-07-06,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+66,PT Fiktif Graha Utama,330717,2025-06-20,Banten,Kab. Tangerang,Produk Kehutanan,4823.90.99,7.500 KGM,2025-07-08,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+67,PT Fiktif Jaya Elektrik,891317,2025-05-29,Banten,Kab. Tangerang,Plastik Hilir,3919.10.99,2 PCE,2025-07-09,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+68,PT Fiktif Mitra Sejahtera,200397,2025-06-04,Banten,Kota Tangerang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,1 PCE,2025-07-09,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran
+69,PT Fiktif Prima Gemilang,783880,2025-06-03,Banten,Kab. Tangerang,Plastik Hilir,3923.90.90,2.400 PCE,2025-07-10,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+70,PT Fiktif Mega Pratama,939930,2025-05-14,Banten,Kota Tangerang,Produk Kehutanan,4823.90.99,10.000 KGM,2025-07-11,Tidak memiliki LS,Tidak memiliki LS,Pemblokiran Akses Pabean
+71,PT Fiktif Sentosa Teknik,758165,2025-06-14,Jawa Barat,Kab. Bekasi,Plastik Hilir,3919.10.99,500 PCE,2025-07-12,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+72,PT Fiktif Bumi Industri,702866,2025-06-19,Jawa Barat,Kab. Bekasi,Makanan dan Minuman,2106.90.99,8.500 KGM,2025-07-13,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang atau Re-ekspor
+73,PT Fiktif Mega Pratama,201342,2025-04-22,Jawa Barat,Kab. Bandung Barat,Hewan dan Produk Hewan,0202.30.00,500 KGM,2025-07-15,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+74,PT Fiktif Sinar Sukses,906857,2025-07-08,Banten,Kab. Tangerang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,500 PCE,2025-07-17,Tidak memiliki NPB,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+75,PT Fiktif Makmur Sejahtera,171510,2025-06-01,Jawa Barat,Kab. Bekasi,Plastik Hilir,3924.10.90,1.000 PCE,2025-07-17,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+76,PT Fiktif Mitra Logistik,157379,2025-05-31,Jawa Barat,Kota Bogor,Plastik Hilir,3926.90.39,2.400 PCE,2025-07-18,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+77,PT Fiktif Bintang Persada,690552,2025-06-05,Banten,Kab. Tangerang,Bahan Kimia Tertentu,2915.70.10,3.000 KGM,2025-07-20,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+78,PT Fiktif Cahaya Gemilang,907168,2025-06-03,Jawa Barat,Kab. Bogor,Plastik Hilir,3926.90.39,50 PCE,2025-07-21,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+79,PT Fiktif Cahaya Gemilang,908507,2025-07-01,Jawa Barat,Kab. Bekasi,SNI Wajib - Kipas Angin,8414.51.10,2.400 PCE,2025-07-23,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+80,PT Fiktif Karya Trading,935821,2025-06-13,Banten,Kab. Tangerang,Hasil Perikanan,0306.17.19,250 KGM,2025-07-24,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+81,PT Fiktif Indo Perkasa,620974,2025-06-15,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0202.30.00,6.750 KGM,2025-07-25,Tidak memiliki PI,Tidak memiliki PI,Pemblokiran Akses Pabean
+82,PT Fiktif Karya Sejahtera,452595,2025-06-23,Jawa Barat,Kab. Bogor,Barang Berbasis Sistem Pendingin,8418.50.19,50 NIU,2025-07-26,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+83,PT Fiktif Harapan Pratama,186324,2025-06-22,Banten,Kota Tangerang,Hasil Perikanan,0306.17.19,8.500 KGM,2025-07-26,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+84,PT Fiktif Abadi Niaga,331373,2025-06-24,Jawa Barat,Kota Bekasi,Hewan dan Produk Hewan,0206.29.00,5.500 KGM,2025-07-27,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+85,PT Fiktif Jaya Trading,454576,2025-06-18,Jawa Barat,Kab. Bandung,Plastik Hilir,3926.90.39,250 PCE,2025-07-27,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+86,PT Fiktif Bintang Logistik,304570,2025-06-21,Banten,Kota Tangerang,Plastik Hilir,3926.90.99,2.400 PCE,2025-07-27,Tidak memiliki PI dan LS,Tidak memiliki PI dan LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+87,PT Fiktif Indo Pangan,621062,2025-05-20,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,5.000 PCE,2025-07-28,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+88,PT Fiktif Abadi Plastindo,724068,2025-06-29,Banten,Kab. Tangerang,Plastik Hilir,3924.10.90,1 PCE,2025-07-28,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+89,PT Fiktif Jaya Pangan,532572,2025-06-03,Banten,Kab. Tangerang,Barang Berbasis Sistem Pendingin,8415.10.10,50 NIU,2025-07-28,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+90,PT Fiktif Cahaya Utama,572640,2025-06-17,Banten,Kab. Tangerang,Plastik Hilir,3926.90.39,250 PCE,2025-08-05,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+91,PT Fiktif Sinar Logistik,333587,2025-07-10,Banten,Kab. Tangerang,Plastik Hilir,3926.90.39,1 PCE,2025-08-06,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+92,PT Fiktif Karya Sejahtera,942284,2025-07-11,Banten,Kab. Tangerang,Plastik Hilir,3923.90.90,1 PCE,2025-08-06,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+93,PT Fiktif Sinar Sukses,519976,2025-07-07,Jawa Barat,Kab. Bekasi,Plastik Hilir,3919.90.99,500 PCE,2025-08-07,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+94,PT Fiktif Abadi Plastindo,250695,2025-07-19,Banten,Kota Tangerang Selatan,Produk Kehutanan,4819.10.00,8.000 KGM,2025-08-08,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+95,PT Fiktif Jaya Elektrik,498401,2025-06-24,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,2.400 PCE,2025-08-09,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+96,PT Fiktif Indo Gemilang,714415,2025-06-16,Banten,Kab. Tangerang,Plastik Hilir,3924.10.90,50 PCE,2025-08-09,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+97,PT Fiktif Abadi Niaga,164508,2025-06-23,Banten,Kab. Tangerang,SNI Wajib - Baja,7208.51.00,"9,920 TNE",2025-08-11,Tidak memiliki NPB,Tidak memiliki NPB,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+98,PT Fiktif Jaya Bersama,702424,2025-06-18,Jawa Barat,Kab. Bogor,Plastik Hilir,3923.90.90,50 PCE,2025-08-11,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+99,PT Fiktif Graha Logistik,505028,2025-06-19,Banten,Kab. Serang,Plastik Hilir,3926.90.39,20 PCE,2025-08-12,Tidak memiliki LS,Tidak memiliki LS,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+100,PT Fiktif Prima Kimia,201570,2025-06-13,Jawa Barat,Kota Depok,Hewan dan Produk Hewan,0206.29.00,8.250 KGM,2025-08-13,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+101,PT Fiktif Global Lestari,554765,2025-06-17,Jawa Barat,Kota Bandung,Plastik Hilir,3924.10.90,1 PCE,2025-08-15,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+102,PT Fiktif Bintang Bersama,932833,2025-07-17,Banten,Kab. Serang,Plastik Hilir,3919.10.99,10 PCE,2025-08-15,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+103,PT Fiktif Jaya Teknik,756799,2025-07-15,Jawa Barat,Kota Bogor,Plastik Hilir,3924.10.90,100 PCE,2025-08-15,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+104,PT Fiktif Harapan Pratama,239843,2025-07-06,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,1 PCE,2025-08-17,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+105,PT Fiktif Tri Pratama,680586,2025-06-29,Banten,Kab. Serang,Plastik Hilir,3924.10.90,2.400 PCE,2025-08-18,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+106,PT Fiktif Dwi Makmur,392440,2025-06-15,Jawa Barat,Kab. Karawang,Plastik Hilir,3919.10.99,250 PCE,2025-08-18,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+107,PT Fiktif Abadi Niaga,645254,2025-03-18,Jawa Barat,Kab. Bekasi,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,5.000 PCE,2025-08-19,Tidak memiliki NPB,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+108,PT Fiktif Dwi Teknik,454171,2025-06-23,Jawa Barat,Kab. Bogor,Plastik Hilir,3919.90.99,1 PCE,2025-08-19,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+109,PT Fiktif Surya Makmur,383468,2025-06-21,Jawa Barat,Kab. Bekasi,SNI Wajib - Baja,7208.51.00,"15,574 TNE",2025-08-20,Tidak memiliki NPB,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+110,PT Fiktif Bintang Industri,604078,2025-08-12,Jawa Barat,Kab. Bogor,Bahan Kimia Tertentu,2915.70.10,9.250 KGM,2025-08-21,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+111,PT Fiktif Abadi Kimia,362268,2025-07-07,Jawa Barat,Kab. Bogor,Plastik Hilir,3924.10.90,2 PCE,2025-08-22,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+112,PT Fiktif Tri Trading,908789,2025-07-05,Banten,Kab. Serang,UTTP - Timbangan,8423.10.10,5 SET,2025-08-22,Tidak memiliki Persetujuan Tipe,Tidak memiliki Persetujuan Tipe,Surat Peringatan/Teguran dan Pemusnahan Barang
+113,PT Fiktif Harapan Pangan,358651,2025-07-05,Banten,Kab. Tangerang,Hasil Perikanan,0306.17.19,7.250 KGM,2025-08-24,Tidak memiliki PI,Tidak memiliki PI,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+114,PT Fiktif Cahaya Lestari,928952,2025-05-22,Banten,Kota Tangerang,Plastik Hilir,3926.90.99,50 PCE,2025-08-25,Tidak memiliki LS,Tidak memiliki LS,Pemblokiran Akses Pabean
+115,PT Fiktif Harapan Utama,521558,2025-07-22,Jawa Barat,Kab. Bandung,Plastik Hilir,3924.10.90,5 PCE,2025-08-25,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+116,PT Fiktif Prima Gemilang,660947,2025-06-15,Jawa Barat,Kab. Karawang,Plastik Hilir,3926.90.39,100 PCE,2025-08-26,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+117,PT Fiktif Dwi Pratama,929882,2025-07-13,Banten,Kota Tangerang,Hasil Perikanan,0306.17.19,4.000 KGM,2025-08-27,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+118,PT Fiktif Graha Pangan,497615,2025-07-17,Banten,Kab. Tangerang,Plastik Hilir,3919.90.99,5 PCE,2025-09-01,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+119,PT Fiktif Makmur Perkasa,228611,2025-08-11,Jawa Barat,Kota Bekasi,Plastik Hilir,3926.90.99,20 PCE,2025-09-01,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+120,PT Fiktif Harapan Utama,367687,2025-06-18,Banten,Kab. Tangerang,Plastik Hilir,3926.90.39,500 PCE,2025-09-02,Tidak memiliki PI dan LS,Tidak memiliki PI dan LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+121,PT Fiktif Global Lestari,582684,2025-08-09,Jawa Barat,Kab. Bekasi,Plastik Hilir,3926.90.39,5 PCE,2025-09-03,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+122,PT Fiktif Makmur Sejahtera,537399,2025-08-03,Jawa Barat,Kab. Bekasi,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,50 PCE,2025-09-04,Tidak memiliki NPB,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+123,PT Fiktif Nusantara Utama,200961,2025-07-16,Banten,Kab. Tangerang,Produk Kehutanan,4819.10.00,3.250 KGM,2025-09-05,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+124,PT Fiktif Bintang Mandiri,595600,2025-08-05,Banten,Kota Tangerang Selatan,SNI Wajib - Baja,7208.51.00,"14,570 TNE",2025-09-05,Tidak memiliki NPB,Tidak mencantumkan NPB dalam PIB,Surat Peringatan/Teguran
+125,PT Fiktif Indo Gemilang,173154,2025-07-19,Jawa Barat,Kab. Karawang,Bahan Kimia Tertentu,3507.90.00,5.000 KGM,2025-09-05,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+126,PT Fiktif Abadi Plastindo,955647,2025-05-24,Jawa Barat,Kab. Bekasi,Produk Kehutanan,4823.90.99,1.000 KGM,2025-09-09,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+127,PT Fiktif Mitra Teknik,107116,2025-08-11,Banten,Kab. Tangerang,Makanan dan Minuman,1704.90.99,4.750 KGM,2025-09-09,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+128,PT Fiktif Makmur Elektrik,382280,2025-08-17,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0202.30.00,4.500 KGM,2025-09-10,Tidak memiliki PI,Tidak memiliki PI,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+129,PT Fiktif Sinar Sukses,917480,2025-08-09,Jawa Barat,Kota Bekasi,Plastik Hilir,3919.10.99,10 PCE,2025-09-13,Tidak memiliki PI dan LS,Tidak memiliki PI dan LS,Surat Peringatan/Teguran
+130,PT Fiktif Abadi Sejahtera,734105,2025-07-27,Banten,Kab. Tangerang,Makanan dan Minuman,2106.90.99,9.250 KGM,2025-09-13,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran dan Pemusnahan Barang
+131,PT Fiktif Cahaya Pratama,719334,2025-08-15,Jawa Barat,Kab. Bandung Barat,Plastik Hilir,3919.10.99,100 PCE,2025-09-13,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+132,PT Fiktif Mega Elektrik,129662,2025-07-26,Jawa Barat,Kab. Bogor,Produk Tertentu (Mainan Anak-anak),9503.00.99,100 PCE,2025-09-16,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+133,PT Fiktif Abadi Niaga,530619,2025-08-14,Jawa Barat,Kab. Bekasi,SNI Wajib - Penanak Nasi,8516.60.10,2 PCE,2025-09-16,Tidak memiliki NPB,Tidak memiliki NPB,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+134,PT Fiktif Cahaya Industri,850843,2025-07-27,Banten,Kota Tangerang,Plastik Hilir,3924.10.90,50 PCE,2025-09-17,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+135,PT Fiktif Cahaya Perkasa,211264,2025-07-25,Jawa Barat,Kota Bekasi,Plastik Hilir,3923.90.90,10 PCE,2025-09-17,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+136,PT Fiktif Jaya Makmur,553856,2025-07-11,Banten,Kota Tangerang,Plastik Hilir,3924.10.90,100 PCE,2025-09-19,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+137,PT Fiktif Nusantara Persada,407996,2025-07-14,Banten,Kota Tangerang,Produk Kehutanan,4823.90.99,3.000 KGM,2025-09-19,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+138,PT Fiktif Indo Teknik,431855,2025-08-25,Jawa Barat,Kab. Bekasi,Plastik Hilir,3923.90.90,2 PCE,2025-09-21,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+139,PT Fiktif Tri Gemilang,411728,2025-08-11,Jawa Barat,Kab. Bekasi,Plastik Hilir,3919.10.99,1.000 PCE,2025-09-21,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+140,PT Fiktif Sinar Bersama,974401,2025-07-05,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0202.30.00,4.250 KGM,2025-09-21,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+141,PT Fiktif Graha Logistik,786802,2025-07-05,Jawa Barat,Kab. Karawang,SNI Wajib - Penanak Nasi,8516.60.10,1.000 PCE,2025-09-22,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+142,PT Fiktif Nusantara Bersama,778942,2025-09-14,Jawa Barat,Kota Bogor,Makanan dan Minuman,2106.90.99,3.000 KGM,2025-09-24,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+143,PT Fiktif Cahaya Sukses,186619,2025-08-21,Jawa Barat,Kota Bekasi,Produk Tertentu (Mainan Anak-anak),9503.00.21,1 PCE,2025-09-24,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+144,PT Fiktif Sinar Sukses,765656,2025-09-11,Jawa Barat,Kota Bekasi,Produk Kehutanan,4823.90.99,5.750 KGM,2025-09-24,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+145,PT Fiktif Dwi Trading,623384,2025-08-04,Jawa Barat,Kab. Bogor,Plastik Hilir,3919.90.99,100 PCE,2025-09-25,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Dokumen Lengkap)
+146,PT Fiktif Indo Gemilang,521069,2025-08-03,Banten,Kab. Tangerang,SNI Wajib - Kipas Angin,8414.59.41,2 PCE,2025-09-26,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran dan Pemusnahan Barang
+147,PT Fiktif Indo Industri,843776,2025-09-05,Banten,Kab. Tangerang,SNI Wajib - Baja,7210.49.12,"0,998 TNE",2025-09-27,Tidak memiliki NPB,Tidak memiliki NPB,Pemblokiran Akses Pabean
+148,PT Fiktif Jaya Elektrik,349276,2025-08-08,Jawa Barat,Kab. Bekasi,Plastik Hilir,3919.90.99,250 PCE,2025-10-03,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+149,PT Fiktif Sentosa Mandiri,643955,2025-09-20,Jawa Barat,Kab. Bekasi,Plastik Hilir,3919.90.99,2.400 PCE,2025-10-03,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+150,PT Fiktif Abadi Pratama,922118,2025-08-20,Jawa Barat,Kota Bogor,Plastik Hilir,3924.10.90,50 PCE,2025-10-03,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran
+151,PT Fiktif Cahaya Niaga,281041,2025-08-27,Banten,Kab. Tangerang,Hasil Perikanan,0306.17.19,8.250 KGM,2025-10-04,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+152,PT Fiktif Jaya Logistik,937261,2025-07-30,Banten,Kota Tangerang,Bahan Kimia Tertentu,2922.41.00,3.000 KGM,2025-10-04,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+153,PT Fiktif Karya Perkasa,887341,2025-08-23,Banten,Kota Tangerang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,250 PCE,2025-10-06,Tidak memiliki NPB,Tidak memiliki NPB,Surat Peringatan/Teguran
+154,PT Fiktif Karya Logistik,807844,2025-08-25,Jawa Barat,Kab. Bandung,Produk Tertentu (Mainan Anak-anak),9503.00.21,2.400 PCE,2025-10-07,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+155,PT Fiktif Mitra Kimia,118028,2025-09-16,Banten,Kab. Tangerang,Plastik Hilir,3926.90.39,50 PCE,2025-10-08,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+156,PT Fiktif Mitra Gemilang,186748,2025-09-22,Banten,Kota Tangerang,Plastik Hilir,3923.90.90,1 PCE,2025-10-08,Tidak memiliki PI dan LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+157,PT Fiktif Jaya Makmur,606579,2025-05-09,Banten,Kab. Tangerang,SNI Wajib - Penanak Nasi,8516.60.10,1 PCE,2025-10-08,Tidak memiliki NPB,Tidak memiliki NPB,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
+158,PT Fiktif Nusantara Bersama,460153,2025-09-30,Jawa Barat,Kota Bandung,Plastik Hilir,3926.90.39,100 PCE,2025-10-10,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+159,PT Fiktif Abadi Bersama,470067,2025-09-25,Banten,Kab. Tangerang,Hasil Perikanan,0303.89.19,9.000 KGM,2025-10-13,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+160,PT Fiktif Karya Logistik,185291,2025-09-14,Jawa Barat,Kota Bekasi,Hasil Perikanan,0303.89.19,2.750 KGM,2025-10-13,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+161,PT Fiktif Tri Pratama,327381,2025-07-01,Banten,Kota Tangerang,SNI Wajib - Pelek Kendaraan Bermotor,8708.70.95,500 PCE,2025-10-15,Tidak memiliki NPB,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+162,PT Fiktif Sentosa Elektrik,497720,2025-07-12,Banten,Kota Tangerang,Plastik Hilir,3919.10.99,2.400 PCE,2025-10-17,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+163,PT Fiktif Indo Pangan,192685,2025-08-30,Banten,Kab. Tangerang,Hewan dan Produk Hewan,0504.00.00,6.750 KGM,2025-10-17,Tidak memiliki PI,Tidak memiliki PI,Surat Peringatan/Teguran
+164,PT Fiktif Harapan Pratama,332146,2025-06-10,Banten,Kota Tangerang,Plastik Hilir,3926.90.39,2.400 PCE,2025-10-22,Tidak memiliki PI dan LS,Tidak memiliki PI dan LS,Surat Peringatan/Teguran
+165,PT Fiktif Karya Sejahtera,532878,2025-09-28,Jawa Barat,Kota Bogor,Plastik Hilir,3924.10.90,50 PCE,2025-10-25,Tidak memiliki LS,Tidak mencantumkan LS dalam PIB,Surat Peringatan/Teguran
+166,PT Fiktif Mitra Pangan,808506,2025-09-06,Banten,Kota Tangerang,Hasil Perikanan,0304.99.10,9.750 KGM,2025-10-27,Tidak memiliki PI,Tidak mencantumkan PI dalam PIB,Surat Peringatan/Teguran
+167,PT Fiktif Graha Kimia,274944,2025-10-10,Banten,Kab. Tangerang,Bahan Kimia Tertentu,2922.41.00,3.500 KGM,2025-10-28,Tidak memiliki PI,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+168,PT Fiktif Makmur Trading,899777,2025-09-20,Jawa Barat,Kab. Bekasi,Plastik Hilir,3926.90.39,20 PCE,2025-10-28,Tidak memiliki LS,Tidak ada pelanggaran,Tidak ada pelanggaran (Memiliki Pengecualian)
+169,PT Fiktif Graha Pratama,758994,2025-10-02,Jawa Barat,Kab. Bekasi,Plastik Hilir,3926.90.39,20 PCE,2025-11-01,Tidak memiliki LS,Tidak memiliki LS,Surat Peringatan/Teguran dan Pemusnahan Barang
+170,PT Fiktif Graha Logistik,739461,2025-09-12,Jawa Barat,Kab. Karawang,Plastik Hilir,3923.90.90,1 PCE,2025-11-04,Tidak memiliki LS,Tidak memiliki LS,"Surat Peringatan/Teguran, Penarikan dan Pemusnahan Barang"
